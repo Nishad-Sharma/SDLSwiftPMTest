@@ -1,0 +1,6 @@
+module SDL3 [system] {
+    // consider umbrella/ umbrella header - pass dir and all headers in dir/subdirs are included in module. (causes issues with sdl)
+    header "/opt/homebrew/include/SDL3/SDL.h" // modules primary header, any headers included are also processed 
+    link "SDL3" // tells compiler that this module requires linking. linker will then look for corresponding dylib in this case libSDL3.dylib
+    export * // re-exports declaractions from module headers as part of public API - header symbols available to importers
+}

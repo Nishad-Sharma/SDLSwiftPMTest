@@ -1,0 +1,5 @@
+module Lib [system] {
+    header "/Users/nishadsharma/SDLSwiftPMTest/Sources/Lib.hpp"
+    link "liblib"   // linker will use -lliblib to link liblib.dylib
+    export *
+}
